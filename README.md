@@ -9,7 +9,8 @@ Welcome! <img src="https://github.com/user-attachments/assets/5e2b1025-667a-484f
 I study through books and some classes on YouTube.
 </p>
 
-## Languages <img src="https://github.com/user-attachments/assets/87304dc7-8dee-4a59-8884-a1a9c0566016" width="30" height="" alt="Hi">
+## Languages ![Python](https://shields.io)
+
 
 <img src="https://img.shields.io/badge/-PHP-777BB4?logo=php&logoColor=white&style=plastic" width="70" height="" alt="badge Php">
 
